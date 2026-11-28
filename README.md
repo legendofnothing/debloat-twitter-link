@@ -8,4 +8,4 @@ then drag and drop!! <br>
 but make sure u keep the zip file somewhere permanent <br>
 that is all <br>
 
-chrome extension coming soon on store
+chrome extension: debloat twitter/x link 
